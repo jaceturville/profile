@@ -1,4 +1,4 @@
-# Hi, I'm Jace Turville 👋
+# Hi, I'm Jace Turville
 
 ## About me
 B.S.E. (Chemical Engineering) | CSP-SM, A-CSM, CSM, SSM, SP, CSPO
